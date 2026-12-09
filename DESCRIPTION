@@ -1,6 +1,6 @@
 Package: DominoDataR
 Title: 'Domino Data R SDK'
-Version: 0.3.1
+Version: 0.4.0
 Authors@R: c(
     person("Murat", "Cetin", email = "murat.cetin@dominodatalab.com", role = "cre"),
     person("Gabriel", "Haim", email = "gabriel.haim@dominodatalab.com", role = "aut"))
